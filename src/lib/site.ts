@@ -6,7 +6,7 @@ export const site = {
     "Gogu Technologies Inc. helps organizations across North America modernize technology, build scalable software, accelerate cloud transformation, improve delivery, and unlock business value through AI.",
   url: "https://www.gogu-tech.ca",
   foundedYear: 2016,
-  legalEffectiveDate: "July 29, 2026",
+  legalEffectiveDate: "January 1, 2026",
   jurisdiction: "Province of Ontario, Canada",
   location: "Toronto, Ontario, Canada",
   serviceArea: "Serving organizations across North America",
